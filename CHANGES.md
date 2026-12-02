@@ -1,3 +1,19 @@
+2026-12-02, Version 6.0.0
+=========================
+
+Maintained fork: flexanalytics/loopback-connector-postgresql. Keeps the
+Redshift discovery and ORDER BY fixes on top of upstream 5.5.1.
+
+ * BREAKING: require Node.js 22+ (loopback-connector 8)
+
+ * upgrade loopback-connector 4.7.0 -> 8 (msgpack5 6.1, uuid 14),
+   strong-globalize 3.3.0 -> 6 and uuid 8 -> 11.1.1 (uuid 11 keeps a
+   CommonJS build). Clears the msgpack5, uuid, cross-spawn and lodash
+   advisories. Generated SQL is unchanged.
+
+ * regenerate package-lock.json
+
+
 2022-08-06, Version 5.5.1
 =========================
 
