@@ -1,3 +1,14 @@
+2026-12-02, Version 1.0.1 (Flex Analytics)
+=========================================
+
+ * rename package to @flexanalytics/loopback-connector-postgresql so npm
+   audit no longer matches upstream advisories against the fork's Flex
+   version numbers
+
+ * remove the inherited upstream CI workflow (ran Node 12-16, which this
+   release no longer supports)
+
+
 2026-12-02, Version 1.0.0 (Flex Analytics)
 =========================================
 
