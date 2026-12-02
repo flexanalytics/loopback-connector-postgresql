@@ -1,5 +1,5 @@
-2026-12-02, Version 6.0.0
-=========================
+2026-12-02, Version 1.0.0 (Flex Analytics)
+=========================================
 
 Maintained fork: flexanalytics/loopback-connector-postgresql. Keeps the
 Redshift discovery and ORDER BY fixes on top of upstream 5.5.1.
